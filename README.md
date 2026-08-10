@@ -15,7 +15,7 @@
 
 ## 🧠 Who Am I?
 
-🎓 CSE @ MMMUT (CGPA: 8.50)  
+🎓 CSE @ MMMUT (CGPA: 8.59)  
 🏆 ICPC 2025 Regionalist
 💻 Full-Stack Developer (MERN + Cloud + AI)  
 🔥 Solved 1500+ DSA Problems across platforms  
