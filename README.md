@@ -53,9 +53,9 @@ https://ritesh-portfolio-dusky.vercel.app
 ## 🏆 Achievements (What Makes Me Stand Out)
 
 - 🥇 **ICPC 2025 Regionalist**
-- 💙 **Codeforces Specialist** (1419+ Rating)
-- 🟡 **LeetCode Knight** (2000+ Rating)
-- ⭐ **CodeChef 3-Star** (1700+ Rating)
+- 💙 **Codeforces Specialist** (1419 Rating)
+- 🟡 **LeetCode Knight** (2001 Rating)
+- ⭐ **CodeChef 3-Star** (1703 Rating)
 - 🌍 **Meta Hacker Cup 2025 Round 2** (Rank 1611)
 - 🌍 **TCS Codevita Season 13** (Rank 1670)
 
@@ -74,24 +74,32 @@ https://ritesh-portfolio-dusky.vercel.app
 - Competitive programming profile showcase
 - Deployed using Vercel + Render + MongoDB Atlas
 
-### 🧠 SoulCare (AI + MERN + WebSockets)
-- Built scalable mental health platform (500+ users)
+### 🧠 SoulCare (AI + MERN + WebRTC + WebSockets)
+
+🔗 Live Demo: [https://soulcare-nar5.onrender.com/](https://soulcare-nar5.onrender.com/)
+
+- Built scalable mental health platform
 - Integrated **RAG-based AI assistant**
-- Real-time chat using **WebSockets**
+- Real-time chat using **WebRTC** + **WebSockets**
 - Emergency alert system using **sentiment detection**
 
 ---
 
 ### 🍽️ Society HomeChef
+
+🔗 Live Demo: [https://ritesh-portfolio-dusky.vercel.app](https://society-homechef.vercel.app/)
+
 - Full-stack hyperlocal food delivery (Chef + Customer + Rider)
 - JWT Auth + secure OTP verification (expiry + retry limit)
 - Real-time order tracking (Socket.io)
 - Nearest rider assignment (Haversine)
-- Race-condition safe order handling + AI nutrition (Gemini)
+- Race-condition safe order handling + AI nutrition
 
 ---
 
 ### 📊 QuizCraft (Full-Stack Platform)
+
+🔗 Live Demo: [https://ritesh-portfolio-dusky.vercel.app](https://quizcraft-1-i98i.onrender.com/)
 - Dynamic quiz engine (MCQ + Cloze tests)
 - REST APIs + optimized MongoDB design
 - Zustand-powered analytics dashboard
