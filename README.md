@@ -62,17 +62,6 @@ I build **scalable systems, real-world products and optimized solutions**.
 
 ## 💼 Featured Projects (Production-Level)
 
-### 🌐 Personal Portfolio Website
-
-🔗 Live Demo: https://ritesh-portfolio-dusky.vercel.app
-
-- Modern responsive UI/UX
-- Dynamic SEO optimization
-- Visitor analytics tracking system
-- GitHub API integration
-- Competitive programming profile showcase
-- Deployed using Vercel + Render + MongoDB Atlas
-
 ### 🧠 SoulCare (AI + MERN + WebRTC + WebSockets)
 
 🔗 Live Demo: [https://soulcare-nar5.onrender.com/](https://soulcare-nar5.onrender.com/)
