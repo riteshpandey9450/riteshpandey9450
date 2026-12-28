@@ -36,7 +36,7 @@ I build **scalable systems, real-world products and optimized solutions**.
 - Experience & Leadership
 - Contact & Resume
 
-🔗 **Live Portfolio:** https://ritesh-portfolio-dusky.vercel.app/
+🔗 **Live Portfolio:**
 
 ⚡ Built using React, Vite, Node.js, Express.js, MongoDB Atlas, Tailwind CSS, Framer Motion, Vercel & Render.
 
