@@ -2,13 +2,7 @@
 <h3 align="center">🚀 ICPC Regionalist | 💻 Full-Stack Engineer | 🧠 Competitive Programmer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Codeforces+Specialist+(1419);LeetCode+Knight+(1979);Codechef+3-star+(1700);Full+Stack+Developer;AI+%2B+System+Design+Enthusiast&center=true&width=650&height=45">
-</p>
-
-<p align="center">
-  <a href="https://ritesh-portfolio-dusky.vercel.app">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Live-success?style=for-the-badge" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?lines=LeetCode+Knight;Codeforces+Specialist;Codechef+3-star;Full+Stack+Developer;AI+%2B+System+Design+Enthusiast&center=true&width=650&height=45">
 </p>
 
 ---
@@ -16,30 +10,13 @@
 ## 🧠 Who Am I?
 
 🎓 CSE @ MMMUT (CGPA: 8.59)  
-🏆 ICPC 2025 Regionalist
+🏆 ICPC 2025 Regionalist  
 💻 Full-Stack Developer (MERN + Cloud + AI)  
 🔥 Solved 1500+ DSA Problems across platforms  
 
 I build **scalable systems, real-world products and optimized solutions**.
 
 ---
-
-
-## 🌐 Portfolio
-
-🚀 Explore my complete portfolio showcasing:
-
-- Full-Stack Projects
-- Competitive Programming Achievements
-- Technical Skills
-- Certifications
-- Experience & Leadership
-- Contact & Resume
-
-🔗 **Live Portfolio:**
-
-⚡ Built using React, Vite, Node.js, Express.js, MongoDB Atlas, Tailwind CSS, Framer Motion, Vercel & Render.
-
 
 ## 🚀 Tech Stack
 
@@ -75,7 +52,7 @@ I build **scalable systems, real-world products and optimized solutions**.
 
 ### 🍽️ Society HomeChef
 
-🔗 Live Demo: [https://ritesh-portfolio-dusky.vercel.app](https://society-homechef.vercel.app/)
+🔗 Live Demo: [https://society-homechef.vercel.app/](https://society-homechef.vercel.app/)
 
 - Full-stack hyperlocal food delivery (Chef + Customer + Rider)
 - JWT Auth + secure OTP verification (expiry + retry limit)
@@ -87,7 +64,8 @@ I build **scalable systems, real-world products and optimized solutions**.
 
 ### 📊 QuizCraft (Full-Stack Platform)
 
-🔗 Live Demo: [https://ritesh-portfolio-dusky.vercel.app](https://quizcraft-1-i98i.onrender.com/)
+🔗 Live Demo: [https://quizcraft-1-i98i.onrender.com/](https://quizcraft-1-i98i.onrender.com/)
+
 - Dynamic quiz engine (MCQ + Cloze tests)
 - REST APIs + optimized MongoDB design
 - Zustand-powered analytics dashboard
@@ -112,24 +90,19 @@ I build **scalable systems, real-world products and optimized solutions**.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riteshpandey9450&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
-
 ## 🌐 Coding Profiles
 
 <p align="center">
-  <a href="https://ritesh-portfolio-dusky.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live-success?style=for-the-badge&logo=vercel"/>
-  </a>
-
   <a href="https://leetcode.com/u/Pandey_Ritesh/">
-    <img src="https://img.shields.io/badge/LeetCode-1979+-orange?style=for-the-badge&logo=leetcode"/>
+    <img src="https://img.shields.io/badge/LeetCode-2001-orange?style=for-the-badge&logo=leetcode"/>
   </a>
 
   <a href="https://codeforces.com/profile/riteshpandey">
-    <img src="https://img.shields.io/badge/Codeforces-1419+-blue?style=for-the-badge&logo=codeforces"/>
+    <img src="https://img.shields.io/badge/Codeforces-1419-blue?style=for-the-badge&logo=codeforces"/>
   </a>
 
   <a href="https://www.codechef.com/users/r1teshpandey">
-    <img src="https://img.shields.io/badge/CodeChef-1700+-brown?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/CodeChef-1703-brown?style=for-the-badge"/>
   </a>
 </p>
 
@@ -157,10 +130,6 @@ I build **scalable systems, real-world products and optimized solutions**.
   <a href="https://github.com/riteshpandey9450">
     <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
   </a>
-
-  <a href="https://ritesh-portfolio-dusky.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-success?style=for-the-badge&logo=vercel"/>
-  </a>
 </p>
 
 ---
@@ -175,7 +144,8 @@ I build **scalable systems, real-world products and optimized solutions**.
 
 - System Design  
 - Backend Scalability  
-- AI Integration in Real Systems
+- Artificial Intelligence
+- Machine Learning
 - Competitive Programming
 
 ---
